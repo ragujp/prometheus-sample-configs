@@ -29,6 +29,20 @@
   },
   {
     "targets": [
+      "122.128.116.83"
+    ],
+    "labels": {
+      "ookla_id": "75351",
+      "city": "Ginowan",
+      "sponsor": "Gisho Work",
+      "cc": "JP",
+      "fqdn": "gisho.work.prod.hosts.ooklaserver.net",
+      "url": "http://gisho.work:8080/speedtest/upload.php",
+      "ip_family": "v4"
+    }
+  },
+  {
+    "targets": [
       "103.13.250.27"
     ],
     "labels": {
@@ -136,6 +150,20 @@
       "cc": "JP",
       "fqdn": "speed.open.ad.jp.prod.hosts.ooklaserver.net",
       "url": "http://speed.open.ad.jp:8080/speedtest/upload.php",
+      "ip_family": "v4"
+    }
+  },
+  {
+    "targets": [
+      "93.118.41.137"
+    ],
+    "labels": {
+      "ookla_id": "49517",
+      "city": "Tokyo",
+      "sponsor": "OneProvider",
+      "cc": "JP",
+      "fqdn": "tok2.host.speedtest.net.prod.hosts.ooklaserver.net",
+      "url": "http://tok2.host.speedtest.net:8080/speedtest/upload.php",
       "ip_family": "v4"
     }
   },
