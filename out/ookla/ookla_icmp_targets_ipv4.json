@@ -120,22 +120,8 @@
       "city": "Tokyo",
       "sponsor": "GSL Networks",
       "cc": "JP",
-      "fqdn": "ty8.speedtest.gslnetworks.com.prod.hosts.ooklaserver.net",
+      "fqdn": "ty8.speedtest.gslnetworks.com",
       "url": "http://ty8.speedtest.gslnetworks.com:8080/speedtest/upload.php",
-      "ip_family": "v4"
-    }
-  },
-  {
-    "targets": [
-      "219.100.92.232"
-    ],
-    "labels": {
-      "ookla_id": "48463",
-      "city": "Tokyo",
-      "sponsor": "IPA CyberLab 400G",
-      "cc": "JP",
-      "fqdn": "speed.udx.icscoe.jp",
-      "url": "http://speed.udx.icscoe.jp:8080/speedtest/upload.php",
       "ip_family": "v4"
     }
   },
