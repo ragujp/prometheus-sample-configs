@@ -1471,6 +1471,20 @@
   },
   {
     "targets": [
+      "56.244.0.0"
+    ],
+    "labels": {
+      "provider": "aws",
+      "area": "Asia Pacific",
+      "region": "ap-south-1",
+      "city": "Mumbai",
+      "country": "",
+      "ip_version": "4",
+      "source": "ec2-reachability"
+    }
+  },
+  {
+    "targets": [
       "65.0.0.0"
     ],
     "labels": {
