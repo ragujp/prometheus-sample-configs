@@ -127,6 +127,20 @@
   },
   {
     "targets": [
+      "144.79.161.99"
+    ],
+    "labels": {
+      "ookla_id": "77354",
+      "city": "Tokyo",
+      "sponsor": "MOKLAV GLOBAL GK",
+      "cc": "JP",
+      "fqdn": "speedtest.moklav.co.jp",
+      "url": "http://speedtest.moklav.co.jp:8080/speedtest/upload.php",
+      "ip_family": "v4"
+    }
+  },
+  {
+    "targets": [
       "209.146.123.56"
     ],
     "labels": {
