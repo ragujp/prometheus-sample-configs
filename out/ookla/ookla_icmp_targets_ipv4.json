@@ -127,6 +127,20 @@
   },
   {
     "targets": [
+      "144.79.161.99"
+    ],
+    "labels": {
+      "ookla_id": "77354",
+      "city": "Tokyo",
+      "sponsor": "MOKLAV GLOBAL GK",
+      "cc": "JP",
+      "fqdn": "speedtest.moklav.co.jp",
+      "url": "http://speedtest.moklav.co.jp:8080/speedtest/upload.php",
+      "ip_family": "v4"
+    }
+  },
+  {
+    "targets": [
       "209.146.123.56"
     ],
     "labels": {
@@ -248,20 +262,6 @@
       "cc": "JP",
       "fqdn": "speedtest.hnd.fdcservers.net",
       "url": "http://speedtest.hnd.fdcservers.net:8080/speedtest/upload.php",
-      "ip_family": "v4"
-    }
-  },
-  {
-    "targets": [
-      "50.7.158.179"
-    ],
-    "labels": {
-      "ookla_id": "60324",
-      "city": "Tokyo",
-      "sponsor": "サーバーならDDPS.jp",
-      "cc": "JP",
-      "fqdn": "speedtest.ddps.jp.prod.hosts.ooklaserver.net",
-      "url": "http://speedtest.ddps.jp:8080/speedtest/upload.php",
       "ip_family": "v4"
     }
   },
