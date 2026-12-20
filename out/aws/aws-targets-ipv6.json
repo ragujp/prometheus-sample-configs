@@ -1359,6 +1359,34 @@
   },
   {
     "targets": [
+      "2600:1f00:ec00::53a0:e5c0"
+    ],
+    "labels": {
+      "provider": "aws",
+      "area": "South America",
+      "region": "sa-west-1",
+      "city": "Chile",
+      "country": "",
+      "ip_version": "6",
+      "source": "ec2-reachability"
+    }
+  },
+  {
+    "targets": [
+      "2600:1f1e:c953:9200::ec2"
+    ],
+    "labels": {
+      "provider": "aws",
+      "area": "South America",
+      "region": "sa-west-1",
+      "city": "Chile",
+      "country": "",
+      "ip_version": "6",
+      "source": "ec2-reachability"
+    }
+  },
+  {
+    "targets": [
       "2406:da00:ff00::36ec:0"
     ],
     "labels": {
