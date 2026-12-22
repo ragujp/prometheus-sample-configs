@@ -113,20 +113,6 @@
   },
   {
     "targets": [
-      "219.100.92.232"
-    ],
-    "labels": {
-      "ookla_id": "48463",
-      "city": "Tokyo",
-      "sponsor": "IPA CyberLab 400G",
-      "cc": "JP",
-      "fqdn": "speed.udx.icscoe.jp",
-      "url": "http://speed.udx.icscoe.jp:8080/speedtest/upload.php",
-      "ip_family": "v4"
-    }
-  },
-  {
-    "targets": [
       "209.146.123.56"
     ],
     "labels": {
@@ -136,20 +122,6 @@
       "cc": "JP",
       "fqdn": "ty-bgp-speedtest.nearoute.io.prod.hosts.ooklaserver.net",
       "url": "http://ty-bgp-speedtest.nearoute.io:8080/speedtest/upload.php",
-      "ip_family": "v4"
-    }
-  },
-  {
-    "targets": [
-      "202.222.12.78"
-    ],
-    "labels": {
-      "ookla_id": "15047",
-      "city": "Tokyo",
-      "sponsor": "OPEN Project (via 20G SINET)",
-      "cc": "JP",
-      "fqdn": "speed.open.ad.jp.prod.hosts.ooklaserver.net",
-      "url": "http://speed.open.ad.jp:8080/speedtest/upload.php",
       "ip_family": "v4"
     }
   },
