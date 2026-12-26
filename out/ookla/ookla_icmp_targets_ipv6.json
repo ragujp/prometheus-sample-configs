@@ -113,20 +113,6 @@
   },
   {
     "targets": [
-      "2a12:f8c1:50:f::3"
-    ],
-    "labels": {
-      "ookla_id": "69575",
-      "city": "Tokyo",
-      "sponsor": "Nearoute Limited",
-      "cc": "JP",
-      "fqdn": "ty-bgp-speedtest.nearoute.io.prod.hosts.ooklaserver.net",
-      "url": "http://ty-bgp-speedtest.nearoute.io:8080/speedtest/upload.php",
-      "ip_family": "v6"
-    }
-  },
-  {
-    "targets": [
       "2a01:4020:40::509"
     ],
     "labels": {
